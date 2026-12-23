@@ -92,6 +92,7 @@ Deployment
 The project includes a multi-stage Dockerfile that builds the Maven application and packages the generated JAR into a Java runtime container for deployment on Render.
 
 Deployed application: https://codegaurd-j9ry.onrender.com
+
 Limitations
 - Checks are based on a limited set of rules and do not guarantee code correctness or security.
 - Review history is not persisted across application restarts.
