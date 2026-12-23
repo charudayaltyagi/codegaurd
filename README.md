@@ -93,15 +93,4 @@ The project includes a multi-stage Dockerfile that builds the Maven application 
 
 Deployed application: https://codegaurd-j9ry.onrender.com
 
-Limitations
-- Checks are based on a limited set of rules and do not guarantee code correctness or security.
-- Review history is not persisted across application restarts.
-- The tool is intended for quick educational feedback, not production-grade security analysis.
-- Avoid submitting confidential source code, real passwords, or API keys to the public deployment.
-Future Improvements
-Potential enhancements include:
-- Additional Java code quality and security checks.
-- AST-based analysis for more accurate findings.
-- Severity levels and suggested fixes.
-- Persistent review history.
-- Automated unit and integration tests for detection rules.
+
